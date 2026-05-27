@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Crop Recommendation</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>Smart Crop Recommendation System</h1>
+
+<form action="/predict" method="post">
+
+<label>State</label>
+<select name="district">
+<option value="Telangana">Telangana</option>
+<option value="Andhra Pradesh">Andhra Pradesh</option>
+<option value="Punjab">Punjab</option>
+<option value="Haryana">Haryana</option>
+<option value="Uttar Pradesh">Uttar Pradesh</option>
+<option value="Tamil Nadu">Tamil Nadu</option>
+<option value="Karnataka">Karnataka</option>
+<option value="Kerala">Kerala</option>
+</select>
+
+<label>Soil Type</label>
+<select name="soil">
+<option value="Black">Black</option>
+<option value="Red">Red</option>
+<option value="Alluvial">Alluvial</option>
+<option value="Laterite">Laterite</option>
+</select>
+
+<label>Season</label>
+<select name="season">
+<option value="Kharif">Kharif</option>
+<option value="Rabi">Rabi</option>
+</select>
+
+<label>Water Availability</label>
+<select name="water">
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+</select>
+
+<br><br>
+
+<button type="submit">Predict Crop</button>
+
+</form>
+
+</body>
+</html>

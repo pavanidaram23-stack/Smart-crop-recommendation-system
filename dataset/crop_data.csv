@@ -1,0 +1,18 @@
+District,Soil,Season,Water,Crop
+Telangana,Black,Kharif,Low,Rice
+Telangana,Black,Kharif,Medium,Cotton
+Telangana,Black,Rabi,Medium,Wheat
+Andhra Pradesh,Red,Kharif,Low,Groundnut
+Andhra Pradesh,Red,Kharif,Medium,Rice
+Punjab,Alluvial,Rabi,Medium,Wheat
+Punjab,Alluvial,Rabi,High,Sugarcane
+Haryana,Alluvial,Rabi,Medium,Wheat
+Haryana,Alluvial,Kharif,Medium,Rice
+Uttar Pradesh,Alluvial,Rabi,High,Sugarcane
+Uttar Pradesh,Alluvial,Kharif,Medium,Rice
+Tamil Nadu,Red,Kharif,Low,Rice
+Tamil Nadu,Red,Rabi,Medium,Maize
+Karnataka,Red,Kharif,Medium,Maize
+Karnataka,Black,Rabi,Medium,Wheat
+Kerala,Laterite,Kharif,High,Rice
+Kerala,Laterite,Kharif,Medium,Coconut
